@@ -4,6 +4,8 @@ Go backend developer. I build real-time services, Telegram bots and data scraper
 
 **Open to:** remote Go / backend roles and freelance projects (Telegram bots, scrapers, integrations, APIs).
 
+**Available for contract work — can start within 3 days.**
+
 **Contact:** Telegram [@xx1c81](https://t.me/xx1c81)
 
 ---
